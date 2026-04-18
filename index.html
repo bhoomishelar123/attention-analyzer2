@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AttentionIQ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>⚡ AttentionIQ</h1>
+  <p>Analyze and improve your content’s attention power</p>
+
+  <textarea id="inputText" placeholder="Paste your content here..."></textarea>
+  <button onclick="analyzeText()">Analyze</button>
+
+  <div class="loading" id="loading">Analyzing...</div>
+
+  <div class="result" id="result">
+    <div class="score" id="score"></div>
+    <div class="highlight" id="highlightedText"></div>
+    <div class="suggestions" id="suggestions"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<p style="margin-top:10px; font-size:14px;">
+  🟢 Strong | 🔴 Needs Improvement
+</p>
+<div class="loader-container" id="loaderContainer">
+  <div class="progress-bar">
+    <div class="progress" id="progress"></div>
+  </div>
+  <p id="loadingText">Analyzing your content...</p>
+</div>
+<button id="backBtn" onclick="resetAnalyzer()">🔙 Analyze Another</button>
+<div class="history">
+  <h2>📜 Previous Analyses</h2>
+  <div id="historyList"></div>
+</div>
